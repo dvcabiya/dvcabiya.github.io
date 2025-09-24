@@ -10,13 +10,12 @@ body{
 .bodyText{
   line-height: 110%;
   text-align: center;
-  width: 900px;
+  max-width: 900px;
   margin: 20px;
   height: fit-content;
 }
 .me{
-  width: 700px
-
+  max-height: 50%;
 }
 
 a{
